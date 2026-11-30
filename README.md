@@ -3,7 +3,7 @@ Shoe Me The Price (SMTP) --
 
 AN IPA AGENT FOR GETTING THE BEST ONLINE SHOE PRICES
 
-![alt text](https://github.com/karamjotsinghmalik/ISA-IPA-2019-10-07-IS01FT-GRP-Kickers-Shoe_Me_The_Price/blob/master/templates/Poster.png)
+![alt text](https://github.com/divine-benevolence/ISA-IPA-2019-10-07-IS01FT-GRP-Kickers-Shoe_Me_The_Price/blob/master/templates/Poster.png)
 
 
 # SECTION 2: EXECUTIVE SUMMARY
@@ -68,11 +68,11 @@ Once the application is running, choose any of the two channels for shoe price u
 
 1 Web-interface - 
 - Go to http://127.0.0.1:5000/. This acts as a front-end where the user can request a query to the application. A form will be presented (figure A).
-![alt text](https://github.com/karamjotsinghmalik/ISA-IPA-2019-10-07-IS01FT-GRP-Kickers-Shoe_Me_The_Price/blob/master/templates/UI.png)
+![alt text](https://github.com/divine-benevolence/ISA-IPA-2019-10-07-IS01FT-GRP-Kickers-Shoe_Me_The_Price/blob/master/templates/UI.png)
 Figure A : Web interface of the application
 
 - Complete and submit the form. One can enter more than one shoe names. Press Enter after key-ing in every shoe-name- to make shoe-name chips. On completion, confirmation screen (Figure B) will be shown.
-![alt text](https://github.com/karamjotsinghmalik/ISA-IPA-2019-10-07-IS01FT-GRP-Kickers-Shoe_Me_The_Price/blob/master/templates/Submit.png)
+![alt text](https://github.com/divine-benevolence/ISA-IPA-2019-10-07-IS01FT-GRP-Kickers-Shoe_Me_The_Price/blob/master/templates/Submit.png)
 Figure B: Successful submission of request
 
 - Once the request is successful and correct, the bots will execute on the hosting machine  and will mail the request user with appropriate details in response.
@@ -92,4 +92,4 @@ Figure B: Successful submission of request
 - Please make sure that the entire path of the home folder has no spaces as TagUI has its limitations to not work if folder name has spaces.
 
 # SECTION 6: PROJECT REPORT
-[https://github.com/karamjotsinghmalik/ISA-IPA-2019-10-07-IS01FT-GRP-Kickers-Shoe_Me_The_Price/blob/master/data/Project_Report_STMP_TheKickers.pdf]
+[https://github.com/divine-benevolence/ISA-IPA-2019-10-07-IS01FT-GRP-Kickers-Shoe_Me_The_Price/blob/master/data/Project_Report_STMP_TheKickers.pdf]
